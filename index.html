@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <link rel="preload" href="./font/pook-display.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fef5e4">
+  <title>Trang chủ | Pook Kombucha</title>
+  <link rel="icon" href="./image/Asset 7.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap&subset=vietnamese">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./script.js"></script>
+</head>
+<body data-page="home">
+  <div class="site-bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <a class="skip-link" href="#noi-dung">Đến nội dung chính</a>
+  <header class="topbar"><div class="nav-wrap">
+    <a class="brand" href="./index.html" aria-label="Pook – Trang chủ"><img src="./image/Asset 7.png" alt="POOK"></a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+    <nav id="main-nav" aria-label="Điều hướng chính">
+      <a href="./index.html" aria-current="page">Trang chủ</a>
+      <a href="./san-pham.html">Sản phẩm</a>
+      <a href="./tin-tuc.html">Tin tức & sự kiện</a>
+      <a href="./ve-pook.html">Về Pook</a>
+      <a href="./lien-he.html">Liên hệ</a>
+    </nav>
+    <a href="./gio-hang.html" class="cart-link" data-open-cart><span aria-hidden="true">✿</span> Giỏ hàng <b data-cart-count>0</b></a>
+  </div></header>
+  <main id="noi-dung">
+    <section class="home-hero" aria-labelledby="hero-title">
+      <img class="hero-desktop" src="./image/banner-trang-chu.jpg" alt="" fetchpriority="high">
+      <div class="hero-copy">
+        <h1 id="hero-title">Bật nắp,<br><span>bật vi vu.</span></h1>
+        <p>Một chút chua thanh, một chút bọt vui.<br>Bốn vị kombucha cho ngày bạn muốn thử điều mới.</p>
+        <div class="hero-actions"><a class="hero-primary" href="#huong-vi">Khám phá hương vị</a><a class="hero-story" href="./ve-pook.html">Chuyện nhà Pook</a></div>
+      </div>
+    </section>
+    <section class="flavour-section wrap" id="huong-vi">
+      <div class="section-head"><div><p class="eyebrow">Hương vị mới nhà Pook</p><h2>Bạn chọn vị nào?</h2></div>
+        <div class="filters" role="group" aria-label="Lọc theo hương vị">
+          <button data-filter="all" aria-pressed="true">Tất cả</button>
+          <button data-filter="sweet" aria-pressed="false">Ngọt thanh</button>
+          <button data-filter="spicy" aria-pressed="false">Cay nồng</button>
+        </div>
+      </div>
+      <div class="flavour-grid">
+        <a class="flavour vai" href="./san-pham.html?vi=vai" data-product="vai" data-group="sweet"><img src="./image/vai%20thieu.png" alt="" loading="lazy"><div><h3>Vải</h3><p>Thơm ngọt, mọng nước</p><span aria-hidden="true">+</span></div></a>
+        <a class="flavour gung" href="./san-pham.html?vi=gung" data-product="gung" data-group="spicy"><img src="./image/gung%20se.png" alt="" loading="lazy"><div><h3>Gừng</h3><p>Cay ấm, thơm nồng</p><span aria-hidden="true">+</span></div></a>
+        <a class="flavour viet-quat" href="./san-pham.html?vi=viet-quat" data-product="viet-quat" data-group="sweet"><img src="./image/dau%20tam.png" alt="" loading="lazy"><div><h3>Việt quất</h3><p>Chua dịu, thơm mọng</p><span aria-hidden="true">+</span></div></a>
+        <a class="flavour tao-meo" href="./san-pham.html?vi=tao-meo" data-product="tao-meo" data-group="sweet"><img src="./image/tao%20meo.png" alt="" loading="lazy"><div><h3>Táo mèo</h3><p>Chua thanh, hơi chát</p><span aria-hidden="true">+</span></div></a>
+      </div>
+    </section>
+    <section class="enjoy"><div class="wrap">
+      <p class="eyebrow">Cách thưởng thức</p><h2>Hôm nay, uống Pook ở đâu?</h2>
+      <div class="enjoy-grid">
+        <article><span class="drink-icon" aria-hidden="true"><svg viewBox="0 0 32 40"><path d="M12 4h8v4h-8zM13 8v5l-5 6v15q0 2 2 2h12q2 0 2-2V19l-5-6V8M8 22h16"/></svg></span><div><h3>Bật nút mang đi</h3><p>Chọn vị mình thích và mang theo một chai Pook. Tiếng “pook” lúc bật nút báo hiệu đã đến giờ nghỉ một chút.</p></div></article>
+        <article><span class="drink-icon" aria-hidden="true"><svg viewBox="0 0 32 40"><path d="M6 17h20l-2 18H8zM5 13h22v4H5zM17 13q0-10 9-10 0 8-9 10zM15 13q0-7-8-8 0 6 8 8zM12 20v11m6-11v11"/></svg></span><div><h3>Rót ly tại chỗ</h3><p>Ngồi lại, cầm chiếc ly thủy tinh mát lạnh và nhấp từng ngụm. Có những buổi chiều chỉ cần một ly Pook và một người bạn.</p></div></article>
+      </div>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="footer-grid">
+    <a href="./index.html" class="footer-brand" aria-label="Pook – Trang chủ"><img src="./image/Asset 6.png" alt="POOK"></a>
+    <div><h2>Khám phá</h2><a href="./index.html">Trang chủ</a><a href="./san-pham.html">Sản phẩm</a><a href="./lien-he.html#ban-do">Cửa hàng</a><a href="./tin-tuc.html">Tin tức &amp; sự kiện</a><a href="./ve-pook.html">Về Pook</a><a href="./gio-hang.html">Giỏ hàng</a></div>
+    <div><h2>4 vị nhà Pook</h2><a href="./san-pham.html?vi=vai">Vải</a><a href="./san-pham.html?vi=gung">Gừng</a><a href="./san-pham.html?vi=viet-quat">Việt quất</a><a href="./san-pham.html?vi=tao-meo">Táo mèo</a></div>
+    <div><h2>Thông tin liên hệ</h2><p>Công ty TNHH Pook Việt Nam</p><a href="./lien-he.html#ban-do">97 Man Thiện, phường Tăng Nhơn Phú, TP.HCM</a><a href="tel:0858496273">Hotline: 0858496273</a><a href="mailto:pookvietnam@gmail.com">Email: pookvietnam@gmail.com</a><p>Website: pookvietnam.com</p></div>
+  </div></footer>
+  <dialog id="overlay" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

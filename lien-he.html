@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <link rel="preload" href="./font/pook-display.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fef5e4">
+  <title>Liên hệ | Pook Kombucha</title>
+  <link rel="icon" href="./image/Asset 7.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap&subset=vietnamese">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./script.js"></script>
+</head>
+<body data-page="contact">
+  <div class="site-bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <a class="skip-link" href="#noi-dung">Đến nội dung chính</a>
+  <header class="topbar"><div class="nav-wrap">
+    <a class="brand" href="./index.html" aria-label="Pook – Trang chủ"><img src="./image/Asset 7.png" alt="POOK"></a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu</button>
+    <nav id="main-nav" aria-label="Điều hướng chính">
+      <a href="./index.html">Trang chủ</a>
+      <a href="./san-pham.html">Sản phẩm</a>
+      <a href="./tin-tuc.html">Tin tức & sự kiện</a>
+      <a href="./ve-pook.html">Về Pook</a>
+      <a href="./lien-he.html" aria-current="page">Liên hệ</a>
+    </nav>
+    <a href="./gio-hang.html" class="cart-link" data-open-cart><span aria-hidden="true">✿</span> Giỏ hàng <b data-cart-count>0</b></a>
+  </div></header>
+  <main id="noi-dung">
+    <section class="page-intro"><div class="inner"><h1>Liên hệ với chúng tôi</h1><p>Chúng tôi luôn sẵn sàng lắng nghe bạn</p></div></section>
+    <div class="contact-grid">
+      <section class="contact-form"><h2>Gửi tin nhắn</h2>
+        <form class="form-fields" id="contact-form">
+          <label class="field">HỌ VÀ TÊN<input name="fullname" autocomplete="name" placeholder="Nhập tên của bạn" required></label>
+          <label class="field">EMAIL<input type="email" name="email" autocomplete="email" placeholder="Nhập email" required></label>
+          <label class="field">SỐ ĐIỆN THOẠI<input type="tel" name="phone" autocomplete="tel" placeholder="Nhập số điện thoại"></label>
+          <label class="field">CHỦ ĐỀ<select name="subject" required><option value="">-- Chọn chủ đề --</option><option value="san-pham">Thông tin sản phẩm</option><option value="don-hang">Đơn hàng</option><option value="su-kien">Tin tức &amp; sự kiện</option><option value="khac">Chủ đề khác</option></select></label>
+          <label class="field">TIN NHẮN<textarea name="message" placeholder="Nhập tin nhắn của bạn" required></textarea></label>
+          <button class="btn" type="submit">GỬI TIN NHẮN</button><p id="contact-status" role="status"></p>
+        </form>
+      </section>
+      <section class="contact-card"><h2>Thông tin liên hệ</h2>
+        <section><h3>Địa chỉ</h3><p><strong>Công ty TNHH Pook Việt Nam</strong><br>97 Man Thiện, phường Tăng Nhơn Phú, TP.HCM</p></section>
+        <section><h3>Điện thoại</h3><p>Hotline: <a href="tel:0858496273">0858496273</a></p></section>
+        <section><h3>Email &amp; Website</h3><p>Email: <a href="mailto:pookvietnam@gmail.com">pookvietnam@gmail.com</a><br>Website: pookvietnam.com</p></section>
+        <section><h3>Giờ làm việc</h3><p>Các ngày trong tuần: 9:00 - 22:00</p></section>
+        <section><h3>Theo dõi chúng tôi</h3><div class="socials"><span>Facebook</span><span>Instagram</span><span>Zalo</span><span>Tiktok</span></div></section>
+      </section>
+    </div>
+    <section class="map" id="ban-do" aria-labelledby="map-title">
+      <div class="inner">
+        <div class="map-heading">
+          <div>
+            <h2 id="map-title">Bản đồ cửa hàng</h2>
+            <p>97 Man Thiện, phường Tăng Nhơn Phú, TP.HCM</p>
+          </div>
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=97+Man+Thi%E1%BB%87n%2C+T%C4%83ng+Nh%C6%A1n+Ph%C3%BA%2C+H%E1%BB%93+Ch%C3%AD+Minh%2C+Vi%E1%BB%87t+Nam" target="_blank" rel="noopener">Chỉ đường <span aria-hidden="true">↗</span></a>
+        </div>
+        <iframe title="Google Maps – Cửa hàng Pook tại 97 Man Thiện, TP.HCM"
+          src="https://www.google.com/maps?q=97+Man+Thi%E1%BB%87n%2C+T%C4%83ng+Nh%C6%A1n+Ph%C3%BA%2C+H%E1%BB%93+Ch%C3%AD+Minh%2C+Vi%E1%BB%87t+Nam&amp;hl=vi&amp;z=17&amp;output=embed"
+          loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="footer-grid">
+    <a href="./index.html" class="footer-brand" aria-label="Pook – Trang chủ"><img src="./image/Asset 6.png" alt="POOK"></a>
+    <div><h2>Khám phá</h2><a href="./index.html">Trang chủ</a><a href="./san-pham.html">Sản phẩm</a><a href="./lien-he.html#ban-do">Cửa hàng</a><a href="./tin-tuc.html">Tin tức &amp; sự kiện</a><a href="./ve-pook.html">Về Pook</a><a href="./gio-hang.html">Giỏ hàng</a></div>
+    <div><h2>4 vị nhà Pook</h2><a href="./san-pham.html?vi=vai">Vải</a><a href="./san-pham.html?vi=gung">Gừng</a><a href="./san-pham.html?vi=viet-quat">Việt quất</a><a href="./san-pham.html?vi=tao-meo">Táo mèo</a></div>
+    <div><h2>Thông tin liên hệ</h2><p>Công ty TNHH Pook Việt Nam</p><a href="./lien-he.html#ban-do">97 Man Thiện, phường Tăng Nhơn Phú, TP.HCM</a><a href="tel:0858496273">Hotline: 0858496273</a><a href="mailto:pookvietnam@gmail.com">Email: pookvietnam@gmail.com</a><p>Website: pookvietnam.com</p></div>
+  </div></footer>
+  <dialog id="overlay" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
